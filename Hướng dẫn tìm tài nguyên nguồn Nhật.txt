@@ -1,0 +1,27 @@
+1. Từ khóa tìm kiếm chuẩn tiếng Nhật
+
+Dùng đúng mẫu từ khóa dưới đây trên Google sẽ ra thẳng trang chủ hoặc danh sách tổng hợp của cộng đồng Nhật, tránh được các file "lụm trôi nổi" không rõ nguồn:
+
+    Tìm đồ họa / tileset / sprite cho VX Ace: RPGツクールVX Ace 素材 サイト まとめ hoặc <Tên giả tác> ツクール 素材 (ví dụ: ぴぽや ツクール, てきとーツクール, 白洋菓子店 ツクール).
+
+    Tìm script RGSS3 cho VX Ace: RPGツクールVX Ace スクリプト wiki hoặc RGSS3 スクリプト まとめ.
+
+    Tìm nhạc nền / hiệu ứng âm thanh: フリーBGM ツクール RPG hoặc tìm trực tiếp các kho như 魔王魂, Wingless Seraph (ユーフルカ).
+
+Trang 1: https://booth.pm/ja/items/1129350
+Credit Graphical Asset: 和風素材 作者：ブーソン
+
+Trang 2: https://booth.pm/ja/items/56268?registration=1
+Credit Graphical Asset: 冷符【サークルオブナイン】
+
+Trang 3: https://ci-en.net/creator/29419/article/1499886#17cf329099
+Credit Graphical Asset: 花姫パパ / HanapapaStudio
+
+Trang 4: 
+Credit:
+
+Trang 5: 
+Credit:
+
+Trang 6: 
+Credit:

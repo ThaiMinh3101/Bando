@@ -1,3 +1,14 @@
+Các gói tài nguyên MIỄN PHÍ khi được dùng thì phải Credit vào cuối game
+Các mục Credit:
+	Art
+	Story
+	Graphical Asset
+	BGM and Sound Effects
+	Script
+	Engine: RPGMaker VXAce
+	Distribution Platform
+	Translation
+
 BGM — Background Music (Nhạc nền):
 Nhạc nền chính phát xuyên suốt trong game
 
