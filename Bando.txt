@@ -1,8 +1,9 @@
 —(Minh)—
-Vùng đất Bando (tách biệt hoàn toàn với thế giới thường)
-1 biến cố lớn ở Bando và Boyel người được giao nhiệm vụ đi giải quyết chúng
+Tên game: Border of world
+(tách biệt hoàn toàn với thế giới thường)
+1 biến cố lớn ở Bardo và Boyel người được giao nhiệm vụ đi giải quyết chúng
 Boyel sẽ đi qua 1 chuỗi nhiệm vụ thử thách và trên hành trình ấy những bí ẩn dần hé mở
-Bando là thế giới giữa thế giới người sống và cõi chết, nơi tồn tại của các loại yêu ma (ver nữ)
+Bardo là thế giới giữa thế giới người sống và cõi chết, nơi tồn tại của các loại yêu ma (ver nữ)
 Boyel hành trình chinh phục các bạn nữ và giúp các cô được hoàn thành tâm nguyện
 
 
@@ -10,7 +11,7 @@ Cốt truyện:
 
 
 Chương 1:
-Boyel vô tình lạc vào Bando, chắc biết từ bao giờ cậu đã ngủ trên ngọn đồi xanh rìa rừng và gặp gỡ 1 cô gái kì lạ.
+Boyel vô tình lạc vào Bardo, chắc biết từ bao giờ cậu đã ngủ trên ngọn đồi xanh rìa rừng và gặp gỡ 1 cô gái kì lạ.
 Cô ấy tên là Kaede (người đang trên đường dạo vào rừng tìm ít trái cây để làm bữa tráng miệng cho trưa nay),họ gặp nhau khi Kaede bắt gặp Boyel đang ngủ một cách vô tư bên bìa rừng, cậu đã được đánh thức bởi cô ấy.
 Cô ấy có vẻ chỉ đơn giản là 1 cô gái đầy năng lượng tiện đường nhắc bạn cẩn thận nếu ngủ ngon lành như vậy có thể sẽ bị thú dữ tấn công.
 Cô ấy khá tốt đấy chứ! cậu đã nghĩ vậy. Sau khi tỉnh lại thứ bạn nhớ được chỉ là tên mình, mọi thứ xung quanh khá xa lạ. 
@@ -64,12 +65,12 @@ Vậy thôi mình còn việc phải làm nữa, mình đi trước đây.
 . Cậu bé trên chuyến phiêu lưu đến các vùng đất kỳ lạ của mình
 	+ kết thúc mỗi vùng đất, cậu sẽ thu thập được “Torch Of Memory” (sẽ mở khoá đoạn backstory)
 	+ Mỗi Torch Of Memory sẽ thả hint để ghép lại 1 câu chuyện hoàn chỉnh
-. Ở Bando tiền tệ sẽ là Kẹo. Sen (mức độ điên loạn) sẽ tăng khi chọn các option Đ̴̝̳͒̈́i̶̖̍̂ê̶̝͑n̴̻͋̎ ̵̝̏̽l̷̥̏̒o̵̖̚ạ̵̼̎ń̴̯͝, ngược lại Sen giảm khi chọn điều tốt
+. Ở Bardo tiền tệ sẽ là Kẹo. Sen (mức độ điên loạn) sẽ tăng khi chọn các option Đ̴̝̳͒̈́i̶̖̍̂ê̶̝͑n̴̻͋̎ ̵̝̏̽l̷̥̏̒o̵̖̚ạ̵̼̎ń̴̯͝, ngược lại Sen giảm khi chọn điều tốt
 . Kẹo là kết tinh của quá trình chuyển hoá đào thải Tạp Chất Linh Hồn (thành phẩm của 1 linh hồn đã chấp nhận).
-. Tạp Chất Linh Hồn là bản chất của Bando, khi 1 người ở lại thế giới quá lâu (linh hồn) họ sẽ bị ảnh hưởng bởi Bando và tích tụ Tạp Chất, Tạp Chất càng nhiều tỉ lệ thuận với thanh Sen tăng. Cư dân của Bando là những linh hồn còn mang chấp niệm, họ dùng Kẹo để giữ sự tỉnh táo.
-. Khi Sen đạt 100 họ sẽ bị Bando đồng hoá thành quái vật. Đánh bại quái vật ở Bando cũng sẽ cho người chơi vật phẩm Kẹo. Quái vật đó từng là 1 linh hồn như các cư dân Bando, việc bị đánh bại không có nghĩa linh hồn đó sẽ chết hẵn, đánh quái chỉ là 1 hình thức cạo đi bớt lớp vỏ tạp chất đã ăn quá sâu vào linh hồn họ (tương đương 1 hành động đánh thức sự tỉnh táo, việc này sẽ kết tinh ra Kẹo). Khi bị đánh bại linh hồn đó sẽ hiện diện thành 1 loài quái yếu hơn hoặc họ sẽ trở về hình dáng bình thường.
-. Việc tiêu diệt 1 cư dân Bando bình thường không giúp họ rời khỏi được Bando. Chỉ khi Linh Hồn đó học được thứ mình cần học
-. Ở Bando cậu sẽ đi trên 1 tuyến truyện nhiều cái kết và game không có True Ending.
+. Tạp Chất Linh Hồn là bản chất của Bardo, khi 1 người ở lại thế giới quá lâu (linh hồn) họ sẽ bị ảnh hưởng bởi Bardo và tích tụ Tạp Chất, Tạp Chất càng nhiều tỉ lệ thuận với thanh Sen tăng. Cư dân của Bardo là những linh hồn còn mang chấp niệm, họ dùng Kẹo để giữ sự tỉnh táo.
+. Khi Sen đạt 100 họ sẽ bị Bardo đồng hoá thành quái vật. Đánh bại quái vật ở Bardo cũng sẽ cho người chơi vật phẩm Kẹo. Quái vật đó từng là 1 linh hồn như các cư dân Bardo, việc bị đánh bại không có nghĩa linh hồn đó sẽ chết hẵn, đánh quái chỉ là 1 hình thức cạo đi bớt lớp vỏ tạp chất đã ăn quá sâu vào linh hồn họ (tương đương 1 hành động đánh thức sự tỉnh táo, việc này sẽ kết tinh ra Kẹo). Khi bị đánh bại linh hồn đó sẽ hiện diện thành 1 loài quái yếu hơn hoặc họ sẽ trở về hình dáng bình thường.
+. Việc tiêu diệt 1 cư dân Bardo bình thường không giúp họ rời khỏi được Bardo. Chỉ khi Linh Hồn đó học được thứ mình cần học
+. Ở Bardo cậu sẽ đi trên 1 tuyến truyện nhiều cái kết và game không có True Ending.
 . Game sẽ có cơ chế đếm ngày: day 1, day 2,... sau mỗi lần về quán trọ nghỉ ngơi.
 . Mỗi ngày sẽ có các nhiệm vụ với các nhân vật, tuỳ thuộc việc ta có làm hay không thì ngay ngày hôm sau nhân vật đó sẽ có 1 diễn biến khác
 . Dựa vào mức Sen người chơi sẽ thấy game vẫn tươi sáng hay đã điên loạn CHO NHỮNG CANNON EVENT (1 event nào đó khi muốn game đổi hướng hoàn toàn và sẽ ảnh hưởng đến toàn bộ game sau đó)
