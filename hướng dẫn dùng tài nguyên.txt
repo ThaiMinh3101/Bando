@@ -8,6 +8,9 @@ Các mục Credit:
 	Engine: RPGMaker VXAce
 	Distribution Platform
 	Translation
+Image:
+Background IMG 680 × 480
+Character 384x192
 
 BGM — Background Music (Nhạc nền):
 Nhạc nền chính phát xuyên suốt trong game
